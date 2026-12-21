@@ -60,7 +60,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,CHF,5086,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,CHF,5086,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,CHF,5086,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,CHF,5086,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.625
+0,CHF,5086,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8333333333333334
 0,CHF,5087,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,CHF,5087,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,0.0
 0,CHF,5087,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,0.0
@@ -104,7 +104,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,CHF,5090,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,CHF,5090,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,CHF,5090,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,CHF,5090,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
+0,CHF,5090,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8333333333333334
 0,COPD,1042,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1042,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,COPD,1042,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -154,7 +154,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,COPD,1045,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,COPD,1045,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,COPD,1045,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,COPD,1045,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.7142857142857143
+0,COPD,1045,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8333333333333334
 0,COPD,1046,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1046,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,COPD,1046,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -167,7 +167,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,COPD,1046,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,COPD,1046,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,COPD,1046,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,COPD,1046,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8571428571428571
+0,COPD,1046,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,COPD,1047,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1047,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,COPD,1047,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -178,7 +178,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,COPD,1047,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,COPD,1047,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,COPD,1047,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,COPD,1047,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9166666666666666
+0,COPD,1047,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,COPD,1048,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1048,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,COPD,1048,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -204,7 +204,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,COPD,1049,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,COPD,1049,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,COPD,1049,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,COPD,1049,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.7142857142857143
+0,COPD,1049,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.6666666666666666
 0,COPD,1050,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1050,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,COPD,1050,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -230,7 +230,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,COPD,1051,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,COPD,1051,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,COPD,1051,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,COPD,1051,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.75
+0,COPD,1051,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
 0,COPD,1052,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,COPD,1052,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,COPD,1052,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -342,7 +342,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,1092,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,1092,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,HA,1092,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,1092,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8333333333333334
+0,HA,1092,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,HA,1093,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,0.5
 0,HA,1093,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,HA,1093,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -355,7 +355,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,1093,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,1093,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
 0,HA,1093,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,1093,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8571428571428571
+0,HA,1093,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8
 0,HA,1094,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,HA,1094,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,HA,1094,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,0.0
@@ -379,7 +379,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,1095,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,HA,1095,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,1095,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,1095,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
+0,HA,1095,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,HA,1096,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,0.5
 0,HA,1096,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,HA,1096,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -414,7 +414,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,1098,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,HA,1098,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,1098,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,1098,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9166666666666666
+0,HA,1098,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
 0,HA,1099,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,HA,1099,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,0.0
 0,HA,1099,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,0.0
@@ -436,7 +436,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,1100,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,HA,1100,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,1100,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,1100,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
+0,HA,1100,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
 0,HA,3101,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,HA,3101,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,HA,3101,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -469,7 +469,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,3103,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,HA,3103,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,3103,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,3103,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8
+0,HA,3103,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
 0,HA,3104,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,HA,3104,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,HA,3104,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -480,7 +480,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,HA,3104,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,HA,3104,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,HA,3104,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,HA,3104,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9166666666666666
+0,HA,3104,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
 0,HA,3105,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,HA,3105,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,HA,3105,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -592,7 +592,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,MS,2026,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,MS,2026,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,MS,2026,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,MS,2026,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8
+0,MS,2026,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.75
 0,MS,2027,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,0.0
 0,MS,2027,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,MS,2027,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,0.0
@@ -681,7 +681,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,MS,3033,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,MS,3033,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,MS,3033,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,MS,3033,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9166666666666666
+0,MS,3033,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,MS,3034,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,MS,3034,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,MS,3034,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -843,7 +843,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PD,1005,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PD,1005,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PD,1005,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PD,1005,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
+0,PD,1005,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PD,3006,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PD,3006,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PD,3006,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -855,7 +855,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PD,3006,TimeMeasure1,Test8,Trial2,L,L-Test,1.0
 0,PD,3006,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PD,3006,TimeMeasure1,Test9,Trial2,Surface,Surface Test,1.0
-0,PD,3006,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.75
+0,PD,3006,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.6666666666666666
 0,PD,3007,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PD,3007,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PD,3007,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -903,7 +903,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PD,4010,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PD,4010,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PD,4010,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PD,4010,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.5833333333333334
+0,PD,4010,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
 0,PD,4011,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PD,4011,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,
 0,PD,4011,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,
@@ -977,7 +977,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PD,4019,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PD,4019,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PD,4019,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PD,4019,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8571428571428571
+0,PD,4019,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PD,4020,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PD,4020,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PD,4020,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -1048,7 +1048,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PFF,5066,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PFF,5066,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PFF,5066,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PFF,5066,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9
+0,PFF,5066,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8333333333333334
 0,PFF,5067,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PFF,5067,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PFF,5067,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -1059,7 +1059,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PFF,5067,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PFF,5067,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PFF,5067,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PFF,5067,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.8571428571428571
+0,PFF,5067,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PFF,5068,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PFF,5068,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PFF,5068,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -1070,7 +1070,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PFF,5068,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PFF,5068,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PFF,5068,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PFF,5068,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.9166666666666666
+0,PFF,5068,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PFF,5069,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PFF,5069,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PFF,5069,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -1081,7 +1081,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PFF,5069,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PFF,5069,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PFF,5069,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PFF,5069,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.7142857142857143
+0,PFF,5069,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PFF,5070,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PFF,5070,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PFF,5070,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
@@ -1146,7 +1146,7 @@ fold,cohort,participant_id,time_measure,test,trial,test_name,test_name_pretty,ac
 0,PFF,5076,TimeMeasure1,Test8,Trial1,L,L-Test,1.0
 0,PFF,5076,TimeMeasure1,Test9,Trial1,Surface,Surface Test,1.0
 0,PFF,5076,TimeMeasure1,Test10,Trial1,Halway,Hallway Test,1.0
-0,PFF,5076,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,0.875
+0,PFF,5076,TimeMeasure1,Test11,Trial1,DailyActivities,Simulated Daily Activities,1.0
 0,PFF,5077,TimeMeasure1,Test4,Trial1,TimedUpGo,TUG,1.0
 0,PFF,5077,TimeMeasure1,Test5,Trial1,WalkComfortable,Straight Walk Comfortable,1.0
 0,PFF,5077,TimeMeasure1,Test5,Trial2,WalkComfortable,Straight Walk Comfortable,1.0
